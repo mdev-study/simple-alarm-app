@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>アラームアプリ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>⏰ アラーム</h1>
+
+        <div class="alarm-input">
+            <input type="time" id="alarmTime" value="07:00">
+            <button id="addBtn" class="btn btn-add">追加</button>
+        </div>
+
+        <div class="alarms-list" id="alarmsList">
+            <!-- Alarms will be added here -->
+        </div>
+
+        <audio id="alarmSound" preload="auto">
+            <source src="data:audio/wav;base64,UklGRiYAAABXQVZFZm10IBAAAAABAAEAQB8AAAB9AAACABAAZGF0YQIAAAAAAA==" type="audio/wav">
+        </audio>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
